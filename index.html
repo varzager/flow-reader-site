@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flow Reader — calm speed reading for Chrome</title>
+<meta name="description" content="A calm underline paces each word, so you read faster and keep your place. Web pages and e-books like Kindle. Free.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Flow Reader">
+<meta property="og:title" content="Flow Reader — calm speed reading for Chrome">
+<meta property="og:description" content="A calm underline paces each word, so you read faster and keep your place. Web pages and e-books like Kindle. Free.">
+<meta property="og:url" content="https://varzager.github.io/flow-reader-site/">
+<meta property="og:image" content="https://varzager.github.io/flow-reader-site/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Flow Reader: an underline moving word by word under a line of text">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#0b0d12; --fg:#f3f4f6; --muted:#9aa3b2; --card:#151922; --accent:#3b82f6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:48px 16px 64px; }
+  header { display:flex; align-items:center; gap:12px; }
+  header img { width:40px; height:40px; }
+  h1 { font-size:clamp(36px,7vw,56px); line-height:1.05; letter-spacing:-.02em; margin:32px 0 12px; }
+  .lede { color:var(--muted); font-size:clamp(17px,2.4vw,20px); max-width:36em; margin:0 0 28px; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; padding:12px 22px; border-radius:10px; }
+  .cta:hover { filter:brightness(1.1); }
+  .note { color:var(--muted); font-size:14px; margin-top:10px; }
+  .shot { width:100%; height:auto; border-radius:12px; margin:40px 0; border:1px solid #232836; display:block; }
+  ul { padding:0; list-style:none; display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); }
+  li { background:var(--card); border-radius:12px; padding:16px; }
+  li b { display:block; margin-bottom:4px; }
+  li span { color:var(--muted); font-size:15px; }
+  kbd { font:inherit; background:#232836; padding:1px 6px; border-radius:5px; }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="icon.png" alt=""><strong>Flow Reader</strong></header>
+  <h1>Read faster.<br>Keep your place.</h1>
+  <p class="lede">A calm underline paces each word as you read, with an optional focus ruler. Works on articles, docs and web e-book readers like Kindle, where it turns the page for you.</p>
+  <a class="cta" href="https://chromewebstore.google.com/detail/flow-reader/opaajoaekpfbhnndolopgmfcibppnjom">Add to Chrome — free</a>
+  <p class="note">Press <kbd>⌘⇧E</kbd> (<kbd>Ctrl+Shift+E</kbd> on Windows) on any page. Nothing is collected.</p>
+  <img class="shot" src="shot.png" alt="Flow Reader underlining a line of text on a web page" width="1280" height="800">
+  <ul>
+    <li><b>Pick or press twice</b><span>Click the text to read, or press the shortcut twice to read the page's main text.</span></li>
+    <li><b>Your pace</b><span>Speed up or slow down with Z / X. Pause with Space.</span></li>
+    <li><b>Turns the page</b><span>In book readers it turns to the next page and keeps reading.</span></li>
+  </ul>
+</main>
+</body>
+</html>
